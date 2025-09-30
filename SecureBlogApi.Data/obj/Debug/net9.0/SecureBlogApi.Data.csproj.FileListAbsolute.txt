@@ -1,0 +1,17 @@
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\bin\Debug\net9.0\SecureBlogApi.Data.deps.json
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\bin\Debug\net9.0\SecureBlogApi.Data.runtimeconfig.json
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\bin\Debug\net9.0\SecureBlogApi.Data.dll
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\bin\Debug\net9.0\SecureBlogApi.Data.pdb
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\bin\Debug\net9.0\SecureBlogApi.Domain.dll
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\bin\Debug\net9.0\SecureBlogApi.Domain.pdb
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\obj\Debug\net9.0\SecureBlogApi.Data.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\obj\Debug\net9.0\SecureBlogApi.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\obj\Debug\net9.0\SecureBlogApi.Data.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\obj\Debug\net9.0\SecureBlogApi.Data.AssemblyInfo.cs
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\obj\Debug\net9.0\SecureBlogApi.Data.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\obj\Debug\net9.0\SecureBl.AD48063F.Up2Date
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\obj\Debug\net9.0\SecureBlogApi.Data.dll
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\obj\Debug\net9.0\refint\SecureBlogApi.Data.dll
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\obj\Debug\net9.0\SecureBlogApi.Data.pdb
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\obj\Debug\net9.0\SecureBlogApi.Data.genruntimeconfig.cache
+C:\Users\HP\Desktop\GitCheat2\SecureBlogApi\SecureBlogApi.Data\obj\Debug\net9.0\ref\SecureBlogApi.Data.dll
